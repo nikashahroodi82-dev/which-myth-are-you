@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#233653">
+  <title>تو کدوم اسطوره‌ای؟</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="brand">
+      <span class="brand-mark">✧</span>
+      <span>تو کدوم اسطوره‌ای؟</span>
+    </div>
+    <a class="header-link" href="#quiz-screen">آزمون شخصیت‌شناسی</a>
+  </header>
+
+  <main>
+    <!-- آزمون از همان ابتدا نمایش داده می‌شود -->
+    <section id="quiz-screen" class="screen active">
+      <div class="quiz-container">
+
+        <div class="quiz-top">
+          <span id="question-counter">سؤال ۱ از ۱۵</span>
+          <span id="progress-percent">۷٪</span>
+        </div>
+
+        <div
+          id="progress-track"
+          class="progress-track"
+          role="progressbar"
+          aria-label="میزان پیشرفت آزمون"
+          aria-valuemin="0"
+          aria-valuemax="100"
+          aria-valuenow="0"
+        >
+          <div id="progress-bar" class="progress-bar"></div>
+        </div>
+
+        <div class="question-area">
+          <span class="eyebrow">خودت را کشف کن</span>
+          <h2 id="question-text"></h2>
+          <p class="answer-hint">گزینه‌ای را انتخاب کن که بیشتر به تو نزدیک است.</p>
+          <div id="answers-container" class="answers-grid"></div>
+        </div>
+
+        <div class="quiz-bottom">
+          <button id="back-button" class="text-button" type="button" disabled>
+            → سؤال قبلی
+          </button>
+          <span>با صداقت جواب بده؛ این آزمون برای شناخت بهتر خودته.</span>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- نتیجه آزمون -->
+    <section id="result-screen" class="screen">
+      <div class="result-container">
+
+        <span class="eyebrow">نتیجه آزمون تو</span>
+        <p class="result-intro">اسطوره درون تو...</p>
+
+        <div class="result-image-wrap">
+          <img id="result-image" alt="تصویر نمادین اسطوره نتیجه">
+        </div>
+
+        <h1 id="result-name"></h1>
+        <p id="result-tagline" class="result-tagline"></p>
+        <p id="result-description" class="result-description"></p>
+
+        <section class="traits-section">
+          <h3>ویژگی‌های برجسته تو</h3>
+          <div id="result-traits" class="traits-list"></div>
+        </section>
+
+        <section class="scores-section">
+          <h3>ترکیب اسطوره‌های درون تو</h3>
+          <p class="scores-note">درصدها بر اساس پاسخ‌هایی هستند که انتخاب کردی.</p>
+          <div id="scores-container"></div>
+        </section>
+
+        <p class="result-disclaimer">
+          این آزمون جنبه سرگرمی و خودشناسی دارد و یک ارزیابی علمی یا روان‌شناختی نیست.
+        </p>
+
+        <section class="share-section">
+          <h2>نتیجه‌ات رو به اشتراک بذار</h2>
+          <p>ببین دوستانت کدوم اسطوره هستن!</p>
+
+          <div class="share-buttons">
+            <button id="copy-link-button" class="secondary-button" type="button">
+              کپی لینک آزمون
+            </button>
+            <button id="share-result-button" class="secondary-button" type="button">
+              اشتراک‌گذاری نتیجه
+            </button>
+          </div>
+
+          <p id="share-feedback" class="feedback-message" aria-live="polite"></p>
+        </section>
+
+        <button id="restart-button" class="restart-button" type="button">
+          انجام دوباره آزمون
+        </button>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+
+      <div class="footer-about">
+        <h2>تو کدوم اسطوره‌ای؟</h2>
+        <p>سفری کوتاه برای کشف نماد اسطوره‌ای شخصیت تو.</p>
+      </div>
+<div class="footer-contact">
+        <h3>Let's collaborate!</h3>
+        <a class="email-link" href="mailto:ellanikae@gmail.com">
+          ellanikae@gmail.com
+        </a>
+      </div>
+
+      <div class="footer-credit">
+        <p id="current-date"></p>
+        <p>ساخته شده توسط <strong>نیوا (ellanikae)</strong></p>
+        <a id="footer-quiz-link" href="#">لینک آزمون</a>
+      </div>
+
+    </div>
+  </footer>
+
+</body>
+</html>
